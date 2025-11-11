@@ -119,19 +119,39 @@ pip install -r requirements.txt
 
 ### Usage
 
+#### Running the Application
+
 ```bash
 python main.py
 ```
 
-1. Click "Load Stock File" to load the warehouse inventory Excel file
-2. Click "Load Shipment Report" to load the shipment data Excel file
-3. Click "Perform Analysis" to run the ABC-XYZ analysis
-4. Review results in the preview area
-5. Click "Export to Excel" to save the results
+#### Creating Test Data (Optional)
+
+To generate sample data for testing:
+
+```bash
+python create_test_data.py
+```
+
+This will create two Excel files:
+- `test_stock.xlsx` - Sample stock inventory with 100 products
+- `test_shipment.xlsx` - Sample shipment records
+
+#### Application Workflow
+
+1. Click "📁 Загрузить файл Сток / Load Stock File" to load the warehouse inventory Excel file
+2. Click "📁 Загрузить отчет по отгрузке / Load Shipment Report" to load the shipment data Excel file
+3. Click "▶ Выполнить анализ / Perform Analysis" to run the ABC-XYZ analysis
+4. Review results in the preview area (summary statistics and top products requiring relocation)
+5. Click "💾 Экспортировать в Excel / Export to Excel" to save the results
+
+The application will generate:
+- An Excel file with three sheets: ABC-XYZ Analysis, Placement Analysis, and Summary Statistics
+- A PNG file with four visualization charts
 
 ### Project Status
 
-🚧 **Under Development** - Application code is currently being implemented.
+✅ **Completed** - Application is fully functional and ready to use.
 
 ### License
 
@@ -254,19 +274,39 @@ pip install -r requirements.txt
 
 ### Использование
 
+#### Запуск приложения
+
 ```bash
 python main.py
 ```
 
-1. Нажмите "Загрузить файл Сток" для загрузки Excel файла складского запаса
-2. Нажмите "Загрузить отчет по отгрузке" для загрузки данных об отгрузках
-3. Нажмите "Выполнить анализ" для запуска ABC-XYZ анализа
-4. Просмотрите результаты в области предпросмотра
-5. Нажмите "Экспортировать в Excel" для сохранения результатов
+#### Создание тестовых данных (опционально)
+
+Для генерации тестовых данных:
+
+```bash
+python create_test_data.py
+```
+
+Это создаст два Excel файла:
+- `test_stock.xlsx` - Тестовый складской запас со 100 товарами
+- `test_shipment.xlsx` - Тестовые записи отгрузок
+
+#### Рабочий процесс приложения
+
+1. Нажмите "📁 Загрузить файл Сток / Load Stock File" для загрузки Excel файла складского запаса
+2. Нажмите "📁 Загрузить отчет по отгрузке / Load Shipment Report" для загрузки данных об отгрузках
+3. Нажмите "▶ Выполнить анализ / Perform Analysis" для запуска ABC-XYZ анализа
+4. Просмотрите результаты в области предпросмотра (сводная статистика и товары, требующие перемещения)
+5. Нажмите "💾 Экспортировать в Excel / Export to Excel" для сохранения результатов
+
+Приложение создаст:
+- Excel файл с тремя листами: ABC-XYZ Анализ, Анализ размещения и Сводная статистика
+- PNG файл с четырьмя графиками визуализации
 
 ### Статус проекта
 
-🚧 **В разработке** - Код приложения в настоящее время реализуется.
+✅ **Завершено** - Приложение полностью функционально и готово к использованию.
 
 ### Лицензия
 
